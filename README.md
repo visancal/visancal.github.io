@@ -22,7 +22,7 @@ content ([llmstxt.org](https://llmstxt.org/)).
 
 ## Development
 
-Requires Node ≥ 24 and pnpm.
+Requires Node ≥ 26.15.1 and pnpm.
 
 ```bash
 pnpm install
