@@ -6,7 +6,7 @@ Guidance for AI coding agents (Claude Code, Codex, Cursor…) working in this re
 ## Commands
 
 ```bash
-pnpm install          # install dependencies (Node ≥ 24, see .nvmrc)
+pnpm install          # install dependencies (Node ≥ 26.15.1, see .nvmrc)
 pnpm run dev          # dev server (alias: pnpm run serve)
 pnpm run build        # production build → docs/ (needs network: fonts are fetched at build time)
 pnpm run preview      # serve the production build locally
