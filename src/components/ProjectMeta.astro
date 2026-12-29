@@ -11,7 +11,7 @@ interface Props {
 const { project, class: className } = Astro.props;
 const text = ui[getLang(Astro.url)].projects;
 const isPersonal = project.company === 'Personal';
-const companyColor = isPersonal ? 'var(--color-badge-personal)' : 'var(--color-accent)';
+const companyColor = isPersonal ? 'var(--color-badge-personal)' : 'var(--color-accent-solid)';
 ---
 
 <div class={className}>

@@ -10,13 +10,15 @@ interface Props {
 const { project } = Astro.props;
 const lang = getLang(Astro.url);
 const description = t(project.description, lang);
+// Links read better (and pass Lighthouse's link-text audit) without the protocol
+const urlLabel = project.url?.replace(/^https?:\/\/|\/$/g, '');
 ---
 
 <article class="vs-card vs-project">
   <h2 class="vs-card-title vs-project-title">{t(project.title, lang)}</h2>
   {description && <p class="vs-project-desc">{description}</p>}
   {project.url && (
-    <a href={project.url} target="_blank" rel="noopener noreferrer" class="vs-project-url">{project.url}</a>
+    <a href={project.url} target="_blank" rel="noopener noreferrer" class="vs-project-url">{urlLabel}</a>
   )}
 
   <!-- Date + company live inside the card only on mobile (opposite side on desktop) -->
@@ -51,7 +53,7 @@ const description = t(project.description, lang);
 
   .vs-project-url {
     display: block;
-    color: var(--color-accent);
+    color: var(--color-link-text);
     font-size: 0.78rem;
     white-space: nowrap;
     overflow: hidden;
