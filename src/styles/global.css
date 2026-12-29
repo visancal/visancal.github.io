@@ -7,7 +7,8 @@
   --color-text:      #1A1008;
   --color-text-sec:  #6E6760;
   --color-accent:    #D97757;
-  --color-accent-dk: #B85E3A;
+  --color-accent-dk: #A94F30;
+  --color-accent-solid: #B55A38; /* accent background under white text — 4.7:1 */
   --color-accent-rgb: 217, 119, 87;
   --color-border:    #E8E2D6;
   --color-link-text: #923D1E; /* accessible coral for inline links — 6.3:1 on cream */
@@ -19,7 +20,7 @@
 
   /* Project badges (independent of the theme accent) */
   --color-badge-rd-bg:       rgba(239, 108, 0, 0.12);
-  --color-badge-rd-text:     #C85C00;
+  --color-badge-rd-text:     #9A4700;
   --color-badge-rd-border:   rgba(239, 108, 0, 0.25);
   --color-badge-type-bg:     rgba(74, 96, 144, 0.08);
   --color-badge-type-text:   #4A6090;
@@ -41,6 +42,7 @@
   --color-text-sec:  #5B6B64;
   --color-accent:    #2F7D6B;
   --color-accent-dk: #1F5C4E;
+  --color-accent-solid: #2F7D6B;
   --color-accent-rgb: 47, 125, 107;
   --color-border:    #D8E0D6;
   --color-link-text: #1F5C4E;
@@ -140,7 +142,7 @@ ul { list-style: none; }
 }
 
 .vs-card-link {
-  color: var(--color-accent);
+  color: var(--color-link-text);
   font-size: 0.8rem;
   font-weight: 500;
   text-transform: uppercase;
@@ -164,7 +166,7 @@ ul { list-style: none; }
 
 .vs-chip--date {
   background: rgba(var(--color-accent-rgb), 0.12);
-  color: var(--color-accent);
+  color: var(--color-link-text);
   border: 1px solid rgba(var(--color-accent-rgb), 0.25);
 }
 

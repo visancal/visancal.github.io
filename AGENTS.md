@@ -113,7 +113,7 @@ document.addEventListener('astro:before-swap', cleanup);      // clear timers, o
 
 ## Styling
 
-- Tokens in `global.css`: `--color-bg`, `--color-surface`, `--color-text`, `--color-text-sec`, `--color-accent` (+ `-dk`, `-rgb`), `--color-border`, `--radius-card|pill|sm`, `--shadow-card(-hover)`. `--font-main` (Inter) and `--font-display` (Playfair Display) come from the Astro Fonts API (`astro.config.mjs`). Add a weight there before using it.
+- Tokens in `global.css`: `--color-bg`, `--color-surface`, `--color-text`, `--color-text-sec`, `--color-accent` (+ `-dk`, `-solid` for backgrounds under white text, `-rgb`), `--color-link-text` (accent-coloured text), `--color-border`, `--radius-card|pill|sm`, `--shadow-card(-hover)`. `--font-main` (Inter) and `--font-display` (Playfair Display) come from the Astro Fonts API (`astro.config.mjs`). Add a weight there before using it.
 - Two colour themes, warm (default) and `:root[data-theme='sage']`, picked at random once per browser session by an inline script in `Layout.astro`. Always use tokens, never hard-coded theme colours.
 - Shared classes: `.vs-page`, `.vs-content`, `.vs-page-title`, `.vs-intro-text`, `.vs-card`, `.vs-card-title`, `.vs-card-link`, `.vs-chip` (+ `--date`, `--rd`, `--tech`), `.vs-icon`.
 - Scoped styles do not reach child components. Use `.parent :global(.child-class)` to style markup rendered by `SocialLinks`, `Icon` or `ProjectMeta`.

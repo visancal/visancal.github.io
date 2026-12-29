@@ -182,7 +182,7 @@ export const education: Education[] = [
   {
     center: { en: 'Polytechnic University of Valencia', es: 'Universidad Politécnica de Valencia', va: 'Universitat Politècnica de València' },
     url: 'http://www.upv.es/',
-    img: 'https://raphacasgi.files.wordpress.com/2013/09/a010.jpg',
+    img: '/img/education/upv-degree.webp',
     date: '2002 - 2007',
     title: { en: 'Geodesy and Cartography Engineer', es: 'Ingeniero en Geodesia y Cartografía', va: 'Enginyer en Geodèsia i Cartografia' },
     icon: '/img/education/upv.svg',
@@ -191,7 +191,7 @@ export const education: Education[] = [
   {
     center: { en: 'University of Valencia', es: 'Universidad de Valencia', va: 'Universitat de València' },
     url: 'http://www.uv.es/',
-    img: 'https://www.uv.es/recursos/fatwirepub/ccurl/929/546/SPOT_PRIN_01.jpg',
+    img: '/img/education/uv-degree.webp',
     date: '1998 - 2002',
     title: { en: 'Graduate in Geography', es: 'Licenciado en Geografía', va: 'Llicenciat en Geografia' },
     icon: '/img/education/uv.svg',
@@ -201,7 +201,7 @@ export const education: Education[] = [
 
 // Muted earthy tones to harmonise with the warm cream palette
 export const skills: SkillGroup[] = [
-  { color: '#B85C42', techs: [{ en: 'Front-end development', es: 'Desarrollo front-end', va: 'Desenvolupament front-end' }, 'JavaScript', 'HTML5', 'CSS', 'Vue', 'React', 'TypeScript', 'Astro'] },
+  { color: '#B45A41', techs: [{ en: 'Front-end development', es: 'Desarrollo front-end', va: 'Desenvolupament front-end' }, 'JavaScript', 'HTML5', 'CSS', 'Vue', 'React', 'TypeScript', 'Astro'] },
   {
     color: '#A04E68',
     techs: [
@@ -216,8 +216,8 @@ export const skills: SkillGroup[] = [
   { color: '#5C5490', techs: ['CAD', 'AutoCAD', 'Microstation'] },
   { color: '#4A6090', techs: ['Oracle Spatial', 'PostgreSQL / PostGIS', 'SQL Server', 'SQL', 'Big Query'] },
   { color: '#3D7A9A', techs: ['DevOps', 'Jenkins', 'Docker', 'AWS', 'Google Cloud Platform', 'Linux', 'Bash', 'Kubernetes', 'Terraform'] },
-  { color: '#2E8C8C', techs: ['Java', 'GeoTools', 'Spring'] },
-  { color: '#2E8A78', techs: ['Kafka'] },
+  { color: '#2A7F7F', techs: ['Java', 'GeoTools', 'Spring'] },
+  { color: '#2B8070', techs: ['Kafka'] },
   { color: '#4A7A68', techs: ['Scrum', 'Jira', 'Confluence'] },
 ];
 
