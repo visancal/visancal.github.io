@@ -230,6 +230,19 @@ const DE_CASA_AL_COLE: Text = {
 
 export const projects: Project[] = [
   {
+    title: { en: 'N. Fulgueiras dental clinic', es: 'Clínica Dental N. Fulgueiras', va: 'Clínica Dental N. Fulgueiras' },
+    date: '2026',
+    technologies: ['Astro', 'TypeScript', 'Claude'],
+    company: 'Personal',
+    url: 'https://www.clinicadentalmoncada.com',
+    description: {
+      en: 'Migration of the website of a dental clinic in Moncada (Valencia) from jQuery to Astro, with a light restyling.',
+      es: 'Migración de jQuery a Astro de la web de una clínica dental de Moncada (Valencia), con un ligero rediseño.',
+      va: "Migració de jQuery a Astro de la web d'una clínica dental de Moncada (València), amb un lleuger redisseny.",
+    },
+    rd: false,
+  },
+  {
     title: 'Sekisui US Submarkets',
     date: '2026',
     technologies: ['CARTO 3', 'TypeScript', 'React', 'Deck.gl', 'Big Query'],
