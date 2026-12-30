@@ -106,11 +106,12 @@ const images = ['/img/back/back5.webp', '/img/back/back6.webp'];
     align-items: flex-start;
   }
 
-  /* 40px column centred on the line */
+  /* 40px column. Odd size and uneven margins so the centre matches the 1px line */
   .vs-dot {
-    width: 10px;
-    height: 10px;
-    margin: 22px 15px 0;
+    position: relative; /* paint above the line */
+    width: 11px;
+    height: 11px;
+    margin: 22px 14px 0 15px;
     flex-shrink: 0;
     border-radius: 50%;
     background: var(--color-accent);
