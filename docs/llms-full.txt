@@ -95,6 +95,13 @@ Proficient in physical geography
 
 ## Projects
 
+### N. Fulgueiras dental clinic (2026)
+Company: Personal
+Technologies: Astro, TypeScript, Claude
+URL: https://www.clinicadentalmoncada.com
+
+Migration of the website of a dental clinic in Moncada (Valencia) from jQuery to Astro, with a light restyling.
+
 ### Sekisui US Submarkets (2026)
 Company: Carto
 Technologies: CARTO 3, TypeScript, React, Deck.gl, Big Query
